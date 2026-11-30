@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/4a2c4a6f-3e61-495f-b920-a66c1c15e5fa?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # ChromaDeck
 
 ChromaDeck is a massive, open-source, fully custom USB MIDI Control Surface designed for streaming, video editing, and live audio mixing. Built around the powerful STM32F407 microcontroller, it features 4 motorized-style slide potentiometers (faders), 6 rotary encoders, 8 tactile push buttons, and a dazzling array of 30 WS2812B individually addressable RGB LEDs. It also features a high-speed 4.0" TFT LCD module driven via FSMC for lightning-fast UI updates.
